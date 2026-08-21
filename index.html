@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Freddy Joshwa | Full Stack Developer & Software Developer</title>
+  <meta name="description" content="Portfolio of Freddy Joshwa, an IT student and Full Stack Developer focused on building practical, scalable, and high-performance digital products and web applications.">
+  <meta name="keywords" content="Freddy Joshwa, Full Stack Developer, Software Developer, Python, FastAPI, Django, Java, MySQL, Software Engineer, B.Sc IT, Coimbatore">
+  <meta name="author" content="Freddy Joshwa">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Freddy Joshwa | Full Stack Developer & Software Developer">
+  <meta property="og:description" content="Portfolio of Freddy Joshwa, an IT student and Full Stack Developer focused on building practical web applications.">
+  <meta property="og:image" content="assets/compliance.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <!-- Geometric Overlapping Logo Monogram -->
+        <svg class="fj-logo-svg" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <path class="logo-path-f" d="M20 20 H60 M20 42 H48 M20 20 V65" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+          <path class="logo-path-j" d="M48 30 V60 C48 70 35 70 35 60" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+          <circle class="logo-dot" cx="60" cy="20" r="5" fill="#B8FF5A" />
+        </svg>
+      </div>
+      <div class="preloader-progress-bar">
+        <div class="preloader-progress-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ambient Background -->
+  <div class="bg-ambient">
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Spotlight Glow -->
+  <div class="mouse-spotlight"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="header">
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="nav-logo" aria-label="Freddy Joshwa Home">
+        <!-- Logo monogram -->
+        <svg class="fj-logo-svg" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <path class="logo-path-f" d="M20 20 H60 M20 42 H48 M20 20 V65" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+          <path class="logo-path-j" d="M48 30 V60 C48 70 35 70 35 60" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+          <circle class="logo-dot" cx="60" cy="20" r="5" fill="#B8FF5A" />
+        </svg>
+      </a>
+      
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-talk magnetic-button">Let's Talk &nearr;</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-layout-grid">
+          
+          <!-- LEFT SIDE: Content -->
+          <div class="hero-left-content">
+            <div class="availability-badge reveal-item">
+              <span class="status-dot"></span>
+              AVAILABLE FOR OPPORTUNITIES
+            </div>
+
+            <span class="hero-welcome reveal-item">HELLO, I'M</span>
+            <h1 class="hero-name reveal-item">
+              <span class="name-first">FREDDY</span>
+              <span class="name-last">JOSHWA</span>
+            </h1>
+            
+            <p class="hero-roles reveal-item">Full Stack Developer &middot; Software Developer</p>
+            
+            <p class="hero-desc reveal-item">
+              I build practical web applications and software products, working across frontend interfaces, backend APIs, databases and deployment.
+            </p>
+
+            <div class="hero-ctas reveal-item">
+              <a href="#work" class="btn btn-primary magnetic-button">Explore My Work &darr;</a>
+              <a href="assets/Freddy-Joshwa-Resume.pdf" download="Freddy-Joshwa-Resume.pdf" class="btn btn-secondary magnetic-button">Download Resume &darr;</a>
+              <a href="#contact" class="btn-subtle-cta reveal-item">Let's Talk &nearr;</a>
+            </div>
+
+            <div class="hero-socials reveal-item">
+              <a href="https://github.com/FreddyJoshwa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/freddy-joshwa-996539320" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:freddyjoshwa0@gmail.com" class="social-link" aria-label="Email">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: Interactive Developer Identity Graphic -->
+          <div class="hero-right-visual reveal-item">
+            <div class="orbital-glow"></div>
+            <div class="interactive-orbital-wrapper" id="orbital-root">
+              <!-- Orbit circles -->
+              <div class="orbit-circle line-layer" data-speed="0.1"></div>
+              <div class="orbit-circle line-layer-mid" data-speed="0.2"></div>
+              <div class="orbit-circle line-layer-outer" data-speed="0.3"></div>
+              
+              <!-- Crosshair guides -->
+              <div class="visual-crosshair ch-h"></div>
+              <div class="visual-crosshair ch-v"></div>
+              
+              <!-- Circular typography container -->
+              <div class="orbital-text-container rotating-layer" data-speed="0.05">
+                <svg class="orbital-text-svg" viewBox="0 0 200 200">
+                  <path id="orbit-text-path" d="M 100, 100 m -65, 0 a 65,65 0 1,1 130,0 a 65,65 0 1,1 -130,0" fill="transparent" />
+                  <text class="orbit-svg-text">
+                    <textPath href="#orbit-text-path" startOffset="0%">FULL STACK &bull; SOFTWARE &bull; BUILD &bull; DEPLOY &bull; </textPath>
+                  </text>
+                </svg>
+              </div>
+              
+              <!-- Core center block -->
+              <div class="orbital-core font-mono cursor-parallax" data-speed="0.4">
+                &lt;/&gt;
+              </div>
+
+              <!-- Orbit labels -->
+              <span class="orbit-label label-tr font-mono" data-speed="0.25">FULL STACK</span>
+              <span class="orbit-label label-br font-mono" data-speed="0.15">WEB / SOFTWARE</span>
+              <span class="orbit-label label-bl font-mono" data-speed="0.3">BUILD / 2026</span>
+              <span class="orbit-label label-tl font-mono" data-speed="0.2">AVAILABLE</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+          <span class="mouse-icon">
+            <span class="wheel"></span>
+          </span>
+          <span class="scroll-text">SCROLL TO EXPLORE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container">
+        <div class="section-label">01 / ABOUT</div>
+        
+        <div class="about-layout">
+          <div class="about-main">
+            <h2 class="about-title">I build ideas into working products.</h2>
+            <div class="about-body">
+              <p>I'm a B.Sc. Information Technology student passionate about full-stack development, software development and solving practical problems through technology.</p>
+              <p>I enjoy taking ideas from concept to implementation — building interfaces, backend logic, APIs, working with databases and turning them into functional applications.</p>
+              <p class="highlight-text">My focus is simple: learn by building.</p>
+            </div>
+          </div>
+          
+          <div class="about-meta">
+            <div class="meta-block">
+              <span class="meta-label">EDUCATION</span>
+              <span class="meta-value">B.Sc. Information Technology</span>
+              <span class="meta-sub">KG College of Arts and Science &middot; 2024 — 2027</span>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">FOCUS</span>
+              <span class="meta-value text-accent">Full Stack Development &middot; Software Development</span>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">LOCATION</span>
+              <span class="meta-value">Coimbatore, Tamil Nadu</span>
+            </div>
+            <div class="meta-block">
+              <span class="meta-label">STATUS</span>
+              <span class="meta-value">Open to Software Development Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Break Section -->
+    <section class="philosophy-section scroll-reveal">
+      <div class="container philosophy-container">
+        <div class="philosophy-text">
+          <div class="philosophy-line line-1">I DON'T JUST</div>
+          <div class="philosophy-line line-2">LEARN TECHNOLOGY.</div>
+          <div class="philosophy-line line-3">I BUILD WITH IT.</div>
+        </div>
+        <p class="philosophy-quote">
+          Building real projects is how I understand technology, solve problems and continuously improve.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tech Stack Toolkit Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">02 / TOOLKIT</div>
+          <h2 class="section-title">Technologies behind what I build.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <div class="skills-category">
+            <h3 class="category-title">Programming</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c5.522 0 10 3.582 10 8c0 3.327-2.505 6.22-6.148 7.377L16 22l-4.52-3.136C10.748 18.948 9.89 19 9 19c-5.522 0-10-3.582-10-8s4.478-8 10-8z"/><path d="M7 10h4m-4 3h6"/></svg>
+                <span class="skill-name">Java</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c5.5 0 8 2.5 8 8s-2.5 8-8 8-8-2.5-8-8 2.5-8 8-8z"/><path d="M12 6v8m-4-4h8"/></svg>
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v18H3V3zm11 10c0-1.5-1.5-2-3-2s-3 .5-3 2v4m9-6v6"/></svg>
+                <span class="skill-name">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skills-category">
+            <h3 class="category-title">Frontend</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 3-2 14-6 3-6-3-2-14 8-3z"/><path d="M8 8h8l-1 5H9l.5 2.5 2.5.5 2.5-.5.5-2.5"/></svg>
+                <span class="skill-name">HTML5</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l8 3-2 14-6 3-6-3-2-14 8-3z"/><path d="M8 8h8l-2 8-4 1.5-4-1.5-.5-2.5"/></svg>
+                <span class="skill-name">CSS3</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(150 12 12)"/><circle cx="12" cy="12" r="1.5"/></svg>
+                <span class="skill-name">React.js</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h7c1.5 0 3 1.5 3 3s-1.5 3-3 3h-7V4zm0 6h8c1.5 0 3 1.5 3 3s-1.5 3-3 3H4v-6z"/></svg>
+                <span class="skill-name">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skills-category">
+            <h3 class="category-title">Backend</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                <span class="skill-name">FastAPI</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span class="skill-name">Django</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="skills-category">
+            <h3 class="category-title">Database</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c6 0 6 2 6 2v12c0 2-6 2-6 2s-6 0-6-2V4s0-2 6-2z"/><path d="M6 8c0 2 6 2 6 2s6 0 6-2M6 13c0 2 6 2 6 2s6 0 6-2"/></svg>
+                <span class="skill-name">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skills-category">
+            <h3 class="category-title">Tools</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 15V9a4 4 0 0 0-4-4H9M6 9v6"/></svg>
+                <span class="skill-name">Git</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                <span class="skill-name">GitHub</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/><path d="M9 22V12h6v10"/></svg>
+                <span class="skill-name">VS Code</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="12" rx="9" ry="5"/><path d="M12 2v20M2 12h20"/></svg>
+                <span class="skill-name">Eclipse</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 2a10 10 0 0 1 10 10H12V2z" fill="currentColor" fill-opacity="0.1"/></svg>
+                <span class="skill-name">Postman</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                <span class="skill-name">MySQL Workbench</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cloud Exposure -->
+          <div class="skills-category">
+            <h3 class="category-title">Deployment / Cloud Exposure</h3>
+            <div class="skills-items">
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4M2 10l10-5 10 5M2 14l10 5 10-5"/></svg>
+                <span class="skill-name">Microsoft Azure</span>
+              </div>
+              <div class="skill-item">
+                <svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 22h20L12 2z"/></svg>
+                <span class="skill-name">Vercel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="work-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">03 / SELECTED WORK</div>
+          <h2 class="section-title">Things I've actually built.</h2>
+        </div>
+
+        <div class="projects-list">
+          
+          <!-- PROJECT 01: Compliance Platform -->
+          <div class="project-case flagship scroll-reveal">
+            <div class="project-info">
+              <div class="project-number">01 / FLAGSHIP</div>
+              <div class="project-category">FULL STACK &middot; AUTOMATION &middot; COMPLIANCE</div>
+              <h3 class="project-title">Compliance Platform</h3>
+              <p class="project-description">
+                A full-stack compliance platform designed to simplify environmental compliance workflows and reduce manual reporting for industrial organizations.
+              </p>
+              
+              <div class="project-features">
+                <h4 class="features-title">Core Capabilities</h4>
+                <ul class="features-list">
+                  <li>Company registration and authentication</li>
+                  <li>Compliance dashboard &amp; environment reports upload</li>
+                  <li>PDF report data extraction</li>
+                  <li>Water quality &amp; air emission parameter analysis</li>
+                  <li>Automated compliance checking &amp; alerts</li>
+                  <li>CTO expiry tracking &amp; report generation</li>
+                </ul>
+              </div>
+
+              <!-- Animated SVG Workflow Diagram -->
+              <div class="workflow-container">
+                <div class="workflow-title">COMPLIANCE PROCESSING WORKFLOW</div>
+                <div class="workflow-svg-wrap">
+                  <svg class="workflow-svg" viewBox="0 0 600 80" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Nodes -->
+                    <rect x="10" y="20" width="80" height="40" rx="6" class="wf-node glow-blue" />
+                    <text x="50" y="44" class="wf-text">UPLOAD</text>
+                    
+                    <line x1="90" y1="40" x2="130" y2="40" class="wf-arrow" />
+                    
+                    <rect x="130" y="20" width="80" height="40" rx="6" class="wf-node" />
+                    <text x="170" y="44" class="wf-text">EXTRACT</text>
+                    
+                    <line x1="210" y1="40" x2="250" y2="40" class="wf-arrow" />
+                    
+                    <rect x="250" y="20" width="80" height="40" rx="6" class="wf-node" />
+                    <text x="290" y="44" class="wf-text">ANALYZE</text>
+                    
+                    <line x1="330" y1="40" x2="370" y2="40" class="wf-arrow" />
+                    
+                    <rect x="370" y="20" width="80" height="40" rx="6" class="wf-node glow-red" />
+                    <text x="410" y="44" class="wf-text">CHECK</text>
+                    
+                    <line x1="450" y1="40" x2="490" y2="40" class="wf-arrow" />
+                    
+                    <rect x="490" y="20" width="100" height="40" rx="6" class="wf-node" />
+                    <text x="540" y="44" class="wf-text">REPORT</text>
+                    
+                    <!-- Animated flow signal -->
+                    <circle r="4" class="wf-pulse-dot" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+
+            <div class="project-media-wrap">
+              <div class="project-card-interactive">
+                <img src="assets/compliance.png" alt="Compliance Platform Dashboard mockup" class="project-img" loading="lazy">
+                <div class="project-glow"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 02: DIOD Photography & Films -->
+          <div class="project-case reversed scroll-reveal">
+            <div class="project-info">
+              <div class="project-number">02</div>
+              <div class="project-category">CLIENT PROJECT &middot; FRONTEND &middot; PERFORMANCE</div>
+              <h3 class="project-title">DIOD Photography &amp; Films</h3>
+              <p class="project-description">
+                A photography portfolio website developed for a real client, focused on visual storytelling, responsive design and optimized media delivery.
+              </p>
+              
+              <div class="project-features">
+                <h4 class="features-title">Technical Highlights</h4>
+                <div class="metrics-grid">
+                  <div class="metric-card">
+                    <span class="metric-val">100</span>
+                    <span class="metric-desc">Performance</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-val">WebP</span>
+                    <span class="metric-desc">Optimized Media</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-val">Lazy</span>
+                    <span class="metric-desc">Media Loading</span>
+                  </div>
+                </div>
+                <ul class="features-list" style="margin-top: 1.5rem;">
+                  <li>Responsive layout, photography galleries &amp; video reels</li>
+                  <li>Lazy-loaded media, WebP image &amp; performance optimizations</li>
+                  <li>Production-oriented deployment workflow</li>
+                </ul>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Vercel</span>
+              </div>
+            </div>
+
+            <div class="project-media-wrap">
+              <div class="project-card-interactive">
+                <img src="assets/diod.png" alt="DIOD Photography website layout mockup" class="project-img" loading="lazy">
+                <div class="project-glow"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 03: Fix My Street -->
+          <div class="project-case scroll-reveal">
+            <div class="project-info">
+              <div class="project-number">03</div>
+              <div class="project-category">WEB APPLICATION &middot; CIVIC TECHNOLOGY</div>
+              <h3 class="project-title">Fix My Street</h3>
+              <p class="project-description">
+                A web application designed to simplify civic issue reporting by allowing users to submit public infrastructure problems to the appropriate departments.
+              </p>
+              
+              <div class="project-features">
+                <h4 class="features-title">Core Features</h4>
+                <ul class="features-list">
+                  <li>Civic issue reporting with structured complaint information</li>
+                  <li>Department-oriented issue handling</li>
+                  <li>Complaint status management</li>
+                </ul>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+
+            <div class="project-media-wrap">
+              <div class="project-card-interactive">
+                <img src="assets/fixmystreet.png" alt="Fix My Street civic reporting mockup" class="project-img" loading="lazy">
+                <div class="project-glow"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 04: Telecom CRM System -->
+          <div class="project-case reversed scroll-reveal">
+            <div class="project-info">
+              <div class="project-number">04</div>
+              <div class="project-category">REACT &middot; CRM &middot; FRONTEND APPLICATION</div>
+              <h3 class="project-title">Telecom CRM System</h3>
+              <p class="project-description">
+                A React-based CRM application designed for managing leads and customer information through a structured interface.
+              </p>
+              
+              <div class="project-features">
+                <h4 class="features-title">Core Features</h4>
+                <ul class="features-list">
+                  <li>Lead &amp; customer management</li>
+                  <li>CRUD operations for customer data records</li>
+                  <li>Lead-to-customer conversion tracking</li>
+                  <li>Structured navigation flow</li>
+                </ul>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">React.js</span>
+                <span class="tag">React Router</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-media-wrap">
+              <div class="project-card-interactive">
+                <img src="assets/crm.png" alt="Telecom CRM System dashboard mockup" class="project-img" loading="lazy">
+                <div class="project-glow"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section scroll-reveal">
+      <div class="container">
+        <div class="section-label">04 / EXPERIENCE</div>
+        <h2 class="section-title">Learning beyond the classroom.</h2>
+        
+        <div class="experience-wrapper">
+          <div class="experience-card">
+            <div class="exp-header">
+              <div class="exp-role-wrap">
+                <h3 class="exp-role">Full Stack Development Intern</h3>
+                <span class="exp-company">Nitroware Technologies</span>
+              </div>
+              <div class="exp-meta">
+                <span class="exp-duration">1 Month</span>
+              </div>
+            </div>
+            
+            <p class="exp-desc">
+              Completed a one-month Full Stack Development internship focused on understanding practical web development workflows and strengthening frontend and backend development fundamentals.
+            </p>
+            
+            <div class="exp-tags-wrap">
+              <span class="exp-tag-label">Exposure:</span>
+              <div class="exp-tags">
+                <span class="tag">Django</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Bootstrap</span>
+              </div>
+            </div>
+            <div class="experience-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Development Journey Section -->
+    <section id="journey" class="journey-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">05 / JOURNEY</div>
+          <h2 class="section-title">Learning. Building. Improving.</h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line">
+            <div class="timeline-line-progress"></div>
+          </div>
+
+          <!-- Milestone 1 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024</span>
+              <h3 class="timeline-title">Started B.Sc. Information Technology</h3>
+              <p class="timeline-desc">
+                KG College of Arts and Science &bull; Began developing interest in software development fundamentals.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025</span>
+              <h3 class="timeline-title">Building the Foundation</h3>
+              <p class="timeline-desc">
+                Focused on programming fundamentals, databases, web development and problem solving.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="timeline-item scroll-reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2026</span>
+              <h3 class="timeline-title">From Learning to Building</h3>
+              <p class="timeline-desc">
+                Built practical full-stack applications, worked with backend APIs and relational databases, developed a real client website, explored cloud technologies and continued strengthening software development and problem-solving skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Developer Moment Terminal -->
+    <section class="terminal-section scroll-reveal">
+      <div class="container">
+        <div class="terminal-window">
+          <!-- Window Header Bar -->
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="dot close"></span>
+              <span class="dot minimize"></span>
+              <span class="dot expand"></span>
+            </div>
+            <div class="terminal-title">freddy@portfolio:~</div>
+          </div>
+          <!-- Terminal Content -->
+          <div class="terminal-body font-mono">
+            <div class="terminal-line-group">
+              <div class="terminal-prompt">freddy@portfolio:~$ <span class="command-text" data-cmd="whoami"></span></div>
+              <div class="terminal-output text-muted" id="output-whoami"></div>
+            </div>
+            
+            <div class="terminal-line-group" style="display: none;">
+              <div class="terminal-prompt">freddy@portfolio:~$ <span class="command-text" data-cmd="current_focus"></span></div>
+              <div class="terminal-output text-muted" id="output-focus"></div>
+            </div>
+
+            <div class="terminal-line-group" style="display: none;">
+              <div class="terminal-prompt">freddy@portfolio:~$ <span class="command-text" data-cmd="status"></span></div>
+              <div class="terminal-output text-success" id="output-status"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="container">
+        <div class="section-label">06 / CONTACT</div>
+        
+        <div class="contact-layout">
+          <div class="contact-header-wrap">
+            <h2 class="contact-title">HAVE AN IDEA? <br><span>LET'S BUILD IT.</span></h2>
+            <p class="contact-subtitle">
+              I'm currently open to fresher software development, full-stack development and internship opportunities.
+            </p>
+            
+            <div class="contact-methods">
+              <a href="mailto:freddyjoshwa0@gmail.com" class="contact-item magnetic-button">
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-val">freddyjoshwa0@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/freddy-joshwa-996539320" target="_blank" rel="noopener noreferrer" class="contact-item magnetic-button">
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-val">linkedin.com/in/freddy-joshwa-996539320</span>
+              </a>
+              <a href="https://github.com/FreddyJoshwa" target="_blank" rel="noopener noreferrer" class="contact-item magnetic-button">
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-val">github.com/FreddyJoshwa</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Visual Direct Email CTA Panel -->
+          <div class="contact-cta-panel">
+            <h3 class="panel-title">Let's Connect</h3>
+            <p class="panel-desc">
+              If you have a role or project that aligns with my background, feel free to download my resume or drop me a line directly.
+            </p>
+            <div class="panel-actions">
+              <a href="mailto:freddyjoshwa0@gmail.com" class="btn btn-primary btn-panel magnetic-button">SEND ME AN EMAIL &nearr;</a>
+              <a href="assets/Freddy-Joshwa-Resume.pdf" download="Freddy-Joshwa-Resume.pdf" class="btn btn-secondary btn-panel magnetic-button">Download Resume &darr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo" aria-label="Freddy Joshwa Home">
+          <!-- Logo monogram -->
+          <svg class="fj-logo-svg" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <path class="logo-path-f" d="M20 20 H60 M20 42 H48 M20 20 V65" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+            <path class="logo-path-j" d="M48 30 V60 C48 70 35 70 35 60" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+            <circle class="logo-dot" cx="60" cy="20" r="5" fill="#B8FF5A" />
+          </svg>
+        </a>
+        <div class="footer-details">
+          <div class="footer-name">Freddy Joshwa</div>
+          <div class="footer-desc">Full Stack Developer &middot; Software Developer</div>
+        </div>
+        <a href="#home" class="back-to-top magnetic-button">
+          BACK TO TOP &uarr;
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">&copy; 2026 Freddy Joshwa</div>
+        <div class="footer-socials">
+          <a href="https://github.com/FreddyJoshwa" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/freddy-joshwa-996539320" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:freddyjoshwa0@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

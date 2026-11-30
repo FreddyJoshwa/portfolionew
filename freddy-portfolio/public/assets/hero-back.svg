@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 700" xmlns="http://www.w3.org/2000/svg">
+  <!-- PLACEHOLDER ASSET — swap for a real back-facing silhouette in the same scale -->
+  <defs>
+    <linearGradient id="backSilhouette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151824"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </linearGradient>
+    <linearGradient id="backRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8213f" stop-opacity="0.9"/>
+      <stop offset="15%" stop-color="#e8213f" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#4fc3f7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4fc3f7" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="200" cy="670" rx="90" ry="18" fill="#000" opacity="0.5"/>
+
+  <path d="M160 430 L150 640 L188 640 L200 460 L212 640 L250 640 L240 430 Z" fill="url(#backSilhouette)"/>
+  <path d="M150 260 Q200 235 250 260 L262 430 L138 430 Z" fill="url(#backSilhouette)"/>
+  <path d="M150 270 Q95 305 82 385 L108 398 Q132 332 172 285 Z" fill="url(#backSilhouette)"/>
+  <path d="M250 270 Q305 305 318 385 L292 398 Q268 332 228 285 Z" fill="url(#backSilhouette)"/>
+  <ellipse cx="200" cy="215" rx="53" ry="59" fill="url(#backSilhouette)"/>
+
+  <path d="M150 260 Q200 235 250 260 L262 430 L138 430 Z" fill="url(#backRim)" opacity="0.5"/>
+  <ellipse cx="200" cy="215" rx="53" ry="59" fill="url(#backRim)" opacity="0.5"/>
+</svg>

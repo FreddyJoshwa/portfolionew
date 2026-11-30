@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 700" xmlns="http://www.w3.org/2000/svg">
+  <!-- PLACEHOLDER ASSET — swap this file for a real illustration/photo cutout.
+       Keep the same viewBox proportions (roughly 4:7, standing figure) for animations to line up. -->
+  <defs>
+    <linearGradient id="suitRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8213f"/>
+      <stop offset="100%" stop-color="#8f0f24"/>
+    </linearGradient>
+    <linearGradient id="suitBlack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20222c"/>
+      <stop offset="100%" stop-color="#0a0b10"/>
+    </linearGradient>
+    <radialGradient id="rimGlow" cx="0.5" cy="0.3" r="0.8">
+      <stop offset="0%" stop-color="#4fc3f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4fc3f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="200" cy="670" rx="90" ry="18" fill="#000" opacity="0.45"/>
+
+  <!-- rim light -->
+  <ellipse cx="150" cy="200" rx="220" ry="260" fill="url(#rimGlow)"/>
+
+  <!-- legs -->
+  <path d="M160 430 L150 640 L188 640 L200 460 L212 640 L250 640 L240 430 Z" fill="url(#suitBlack)"/>
+  <path d="M160 430 L150 500 L188 500 L195 430 Z" fill="url(#suitRed)" opacity="0.9"/>
+  <path d="M240 430 L250 500 L212 500 L205 430 Z" fill="url(#suitRed)" opacity="0.9"/>
+
+  <!-- torso -->
+  <path d="M150 260 Q200 240 250 260 L260 430 L140 430 Z" fill="url(#suitRed)"/>
+  <path d="M175 260 Q200 300 225 260 L232 430 L168 430 Z" fill="url(#suitBlack)" opacity="0.85"/>
+
+  <!-- chest emblem: circuit/web hybrid, original mark -->
+  <g stroke="#f5f5f0" stroke-width="2.5" fill="none" opacity="0.9">
+    <path d="M200 285 L200 320 M200 320 L180 345 M200 320 L220 345 M200 320 L200 350 M180 345 L165 335 M220 345 L235 335"/>
+    <circle cx="200" cy="320" r="4" fill="#f5f5f0" stroke="none"/>
+  </g>
+
+  <!-- arms -->
+  <path d="M150 270 Q100 300 85 380 L110 395 Q135 330 172 285 Z" fill="url(#suitRed)"/>
+  <path d="M250 270 Q300 300 315 380 L290 395 Q265 330 228 285 Z" fill="url(#suitRed)"/>
+  <circle cx="88" cy="392" r="16" fill="url(#suitBlack)"/>
+  <circle cx="312" cy="392" r="16" fill="url(#suitBlack)"/>
+
+  <!-- web line texture on suit -->
+  <g stroke="#0a0b10" stroke-width="1.4" opacity="0.5">
+    <path d="M150 270 Q200 310 250 270 M150 340 Q200 380 250 340 M150 400 Q200 440 250 400"/>
+    <path d="M150 270 Q170 350 175 430 M250 270 Q230 350 225 430 M200 260 L200 430"/>
+  </g>
+
+  <!-- head + mask -->
+  <ellipse cx="200" cy="215" rx="52" ry="58" fill="url(#suitRed)"/>
+  <path d="M148 215 Q200 175 252 215 Q252 260 200 270 Q148 260 148 215 Z" fill="url(#suitBlack)" opacity="0.55"/>
+  <!-- eye lenses -->
+  <path d="M168 205 Q182 190 200 200 Q182 215 168 205 Z" fill="#f5f5f0"/>
+  <path d="M232 205 Q218 190 200 200 Q218 215 232 205 Z" fill="#f5f5f0"/>
+  <g stroke="#0a0b10" stroke-width="1.2" opacity="0.6">
+    <path d="M180 190 L165 180 M188 185 L178 172 M200 182 L200 168 M212 185 L222 172 M220 190 L235 180"/>
+  </g>
+</svg>

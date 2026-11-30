@@ -1,0 +1,46 @@
+/* Ambient, low-cost CSS animations that don't need scroll-scrubbing.
+   Everything scroll-driven lives in GSAP timelines inside the components. */
+
+@keyframes flicker {
+  0%, 100% { opacity: 0.55; }
+  45% { opacity: 0.85; }
+  50% { opacity: 0.3; }
+  55% { opacity: 0.8; }
+}
+
+.city-img {
+  animation: none;
+}
+
+@keyframes glowPulse {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(232, 33, 63, 0.25)); }
+  50% { filter: drop-shadow(0 0 22px rgba(232, 33, 63, 0.5)); }
+}
+
+.panel-eyebrow {
+  animation: glowPulse 3.2s ease-in-out infinite;
+}
+
+@keyframes softFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.hud-node {
+  animation: softFloat 5s ease-in-out infinite;
+}
+
+.hud-node:nth-child(2n) {
+  animation-delay: 0.6s;
+}
+
+.hud-node:nth-child(3n) {
+  animation-delay: 1.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-node,
+  .panel-eyebrow {
+    animation: none !important;
+  }
+}
